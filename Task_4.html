@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="Task_4_style.css">
+</head>
+<body>
+    <nav>
+        <h2>My Portfolio</h2>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#todo">To-Do App</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="about">
+        <h1>Hello, I'm Pranitha</h1>
+        <p>Aspiring Web Developer passionate about creating responsive websites.</p>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="project-card">
+            <h3>Knowledge Hub</h3>
+            <p>Learning platform providing educational resources.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Internship Portal</h3>
+            <p>Platform connecting students with internship opportunities.</p>
+        </div>
+    </section>
+
+    <section id="todo">
+        <h2>To-Do List (Local Storage)</h2>
+
+        <input type="text" id="taskInput" placeholder="Enter task">
+        <button onclick="addTask()">Add</button>
+
+        <ul id="taskList"></ul>
+    </section>
+
+    <section id="products">
+        <h2>Products</h2>
+
+        <select id="categoryFilter">
+            <option value="all">All Categories</option>
+            <option value="electronics">Electronics</option>
+            <option value="fashion">Fashion</option>
+        </select>
+
+        <select id="sortOption">
+            <option value="rating">Sort by Rating</option>
+            <option value="price">Sort by Price</option>
+        </select>
+
+        <button onclick="displayProducts()">Apply</button>
+
+        <div id="productContainer"></div>
+    </section>
+
+
+    <section id="contact">
+        <h2>Contact</h2>
+
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Message"></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <script src="Task_4_script.js"></script>
+</body>
+</html>
